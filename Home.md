@@ -1,0 +1,1 @@
+si matura un buono pasto dopo 6 ore e 30 minuti di lavoro compresa la pausa pranzo obbligatoria minima di 30 minuti, alla fine del mese si consegna un blocchetto di buoni pasto maturati.
